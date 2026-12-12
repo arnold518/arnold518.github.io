@@ -95,7 +95,7 @@ cv:
         date: "2023"
         summary: 1st place (Champion) · Team NewTrend
         category: competitive-programming
-        selected: false
+        selected: true
       - title: The 2023 ICPC Asia Seoul Regional Contest
         date: "2023"
         summary: 3rd place · Team NewTrend
